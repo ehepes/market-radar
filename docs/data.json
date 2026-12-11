@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:28:46+00:00",
-  "generated_at_human": "11 Dec 2026, 05:28 UTC",
+  "generated_at": "2026-12-11T11:13:03+00:00",
+  "generated_at_human": "11 Dec 2026, 11:13 UTC",
   "timezone": "Europe/Dublin",
   "totals": {
     "withheld": true,
@@ -128,16 +128,16 @@
       "trade_note": "Revolut crypto fees run up to 1.49% depending on plan \u2014 far higher than its equity commissions. Factor that into any short-horizon idea.",
       "is_proxy": true,
       "as_of": "2026-12-11",
-      "close": 43339.2,
-      "change_1d": -0.0056,
-      "change_5d": 0.0101,
-      "change_21d": -0.1928,
-      "sma50": 59483.22,
-      "sma200": 61602.251,
-      "rsi14": 30.4502,
-      "atr14": 3176.5572,
-      "realized_vol_20": 0.7793,
-      "from_252d_high": -0.4363,
+      "close": 43240.1,
+      "change_1d": -0.0078,
+      "change_5d": 0.0078,
+      "change_21d": -0.1946,
+      "sma50": 59481.238,
+      "sma200": 61601.7555,
+      "rsi14": 30.3154,
+      "atr14": 3200.7858,
+      "realized_vol_20": 0.7792,
+      "from_252d_high": -0.4376,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -182,16 +182,16 @@
       "trade_note": "Not something to trade here \u2014 tracked because it moves the EUR value of every USD-denominated holding above. Forex is on Twelve Data's free tier.",
       "is_proxy": false,
       "as_of": "2026-12-11",
-      "close": 1.0775,
-      "change_1d": 0.001,
-      "change_5d": -0.0046,
-      "change_21d": -0.0178,
-      "sma50": 1.1023,
+      "close": 1.083,
+      "change_1d": 0.0061,
+      "change_5d": 0.0005,
+      "change_21d": -0.0128,
+      "sma50": 1.1024,
       "sma200": 1.1358,
-      "rsi14": 30.069,
-      "atr14": 0.0058,
-      "realized_vol_20": 0.0557,
-      "from_252d_high": -0.0869,
+      "rsi14": 39.0579,
+      "atr14": 0.0062,
+      "realized_vol_20": 0.0605,
+      "from_252d_high": -0.0822,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -209,16 +209,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-11",
-      "close": 1344.77,
-      "change_1d": -0.0009,
-      "change_5d": 0.0157,
-      "change_21d": -0.0905,
-      "sma50": 1714.2698,
-      "sma200": 1814.6281,
-      "rsi14": 34.5845,
-      "atr14": 96.6412,
-      "realized_vol_20": 0.6234,
-      "from_252d_high": -0.445,
+      "close": 1348.6,
+      "change_1d": 0.002,
+      "change_5d": 0.0186,
+      "change_21d": -0.0879,
+      "sma50": 1714.3464,
+      "sma200": 1814.6473,
+      "rsi14": 34.968,
+      "atr14": 97.6155,
+      "realized_vol_20": 0.6238,
+      "from_252d_high": -0.4434,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -533,16 +533,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-11",
-      "close": 53.64,
-      "change_1d": -0.0045,
-      "change_5d": -0.0516,
-      "change_21d": -0.145,
-      "sma50": 71.355,
-      "sma200": 75.8405,
-      "rsi14": 32.6499,
-      "atr14": 4.2881,
-      "realized_vol_20": 0.7674,
-      "from_252d_high": -0.5033,
+      "close": 52.87,
+      "change_1d": -0.0187,
+      "change_5d": -0.0652,
+      "change_21d": -0.1573,
+      "sma50": 71.3396,
+      "sma200": 75.8367,
+      "rsi14": 31.7804,
+      "atr14": 4.3652,
+      "realized_vol_20": 0.768,
+      "from_252d_high": -0.5104,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -562,7 +562,7 @@
         "drawdown": -0.1009,
         "period_high": 162.39
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     },
     {
       "instrument_id": "nasdaq100",
@@ -576,7 +576,7 @@
         "realized_vol": 0.4032,
         "threshold": 0.4
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     },
     {
       "instrument_id": "aapl",
@@ -590,7 +590,7 @@
         "ma": 345.8036,
         "distance": -0.0126
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     },
     {
       "instrument_id": "msft",
@@ -604,7 +604,7 @@
         "drawdown": -0.2055,
         "period_high": 555.8
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     },
     {
       "instrument_id": "nvda",
@@ -618,7 +618,7 @@
         "change": -0.166,
         "days": 5
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     },
     {
       "instrument_id": "crh",
@@ -632,10 +632,100 @@
         "change": -0.0657,
         "days": 1
       },
-      "fired_at": "2026-12-11T05:28:46+00:00"
+      "fired_at": "2026-12-11T11:13:03+00:00"
     }
   ],
   "signals_recent": [
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "crh",
+      "rule_id": "big_move_1d",
+      "level": "medium",
+      "headline": "Down 6.6% on the day",
+      "detail": "Close moved from 95.81 to 89.52 (-6.6%) on the day, past your 5.0% threshold.",
+      "evidence": {
+        "close": 89.52,
+        "as_of": "2026-12-10",
+        "change": -0.0657,
+        "days": 1
+      },
+      "notified": true
+    },
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "nvda",
+      "rule_id": "big_move_5d",
+      "level": "medium",
+      "headline": "Down 16.6% over 5 sessions",
+      "detail": "Close moved from 150.57 to 125.57 (-16.6%) over 5 sessions, past your 10.0% threshold.",
+      "evidence": {
+        "close": 125.57,
+        "as_of": "2026-12-10",
+        "change": -0.166,
+        "days": 5
+      },
+      "notified": false
+    },
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "msft",
+      "rule_id": "drawdown_20pct",
+      "level": "high",
+      "headline": "Down 20.5% from its 252-day high",
+      "detail": "Close 441.60 is -20.5% below the 252-day high of 555.80. Your threshold was 20%.",
+      "evidence": {
+        "close": 441.6,
+        "as_of": "2026-12-10",
+        "drawdown": -0.2055,
+        "period_high": 555.8
+      },
+      "notified": true
+    },
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "aapl",
+      "rule_id": "pullback_to_50",
+      "level": "medium",
+      "headline": "Pulled back to its 50-day average",
+      "detail": "Close 341.43 is within 2.0% of the 50-day SMA (345.80, -1.3%) while still above its 200-day average.",
+      "evidence": {
+        "close": 341.43,
+        "as_of": "2026-12-10",
+        "ma": 345.8036,
+        "distance": -0.0126
+      },
+      "notified": false
+    },
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "nasdaq100",
+      "rule_id": "vol_regime_shift",
+      "level": "medium",
+      "headline": "Volatility jumped to 40% annualised",
+      "detail": "20-day realised volatility is 40%, above your 40% threshold. Position sizes calibrated in calmer conditions carry more risk than they did.",
+      "evidence": {
+        "close": 632.6,
+        "as_of": "2026-12-10",
+        "realized_vol": 0.4032,
+        "threshold": 0.4
+      },
+      "notified": true
+    },
+    {
+      "fired_at": "2026-12-11T11:13:03+00:00",
+      "instrument_id": "allworld",
+      "rule_id": "correction_10pct",
+      "level": "medium",
+      "headline": "Down 10.1% from its 252-day high",
+      "detail": "Close 146.00 is -10.1% below the 252-day high of 162.39. Your threshold was 10%.",
+      "evidence": {
+        "close": 146.0,
+        "as_of": "2026-12-10",
+        "drawdown": -0.1009,
+        "period_high": 162.39
+      },
+      "notified": true
+    },
     {
       "fired_at": "2026-12-11T05:28:46+00:00",
       "instrument_id": "crh",
@@ -1450,96 +1540,6 @@
         "threshold": 25.0
       },
       "notified": true
-    },
-    {
-      "fired_at": "2026-12-04T20:27:41+00:00",
-      "instrument_id": "btc",
-      "rule_id": "crypto_big_move_1d",
-      "level": "medium",
-      "headline": "Down 9.0% on the day",
-      "detail": "Close moved from 48,821.40 to 44,405.20 (-9.0%) on the day, past your 8.0% threshold.",
-      "evidence": {
-        "close": 44405.2,
-        "as_of": "2026-12-04",
-        "change": -0.0905,
-        "days": 1
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-04T20:27:41+00:00",
-      "instrument_id": "amzn",
-      "rule_id": "pullback_to_50",
-      "level": "medium",
-      "headline": "Pulled back to its 50-day average",
-      "detail": "Close 253.08 is within 2.0% of the 50-day SMA (255.77, -1.1%) while still above its 200-day average.",
-      "evidence": {
-        "close": 253.08,
-        "as_of": "2026-12-04",
-        "ma": 255.7696,
-        "distance": -0.0105
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-04T20:27:41+00:00",
-      "instrument_id": "msft",
-      "rule_id": "oversold_dip",
-      "level": "medium",
-      "headline": "RSI(14) fell below 30 \u2014 26.3",
-      "detail": "RSI(14) is 26.3, under your 30 threshold, at a close of 446.53. Commonly described as oversold; in a downtrend RSI can stay low for weeks.",
-      "evidence": {
-        "close": 446.53,
-        "as_of": "2026-12-04",
-        "rsi": 26.2637,
-        "threshold": 30.0
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-04T20:27:41+00:00",
-      "instrument_id": "aapl",
-      "rule_id": "pullback_to_50",
-      "level": "medium",
-      "headline": "Pulled back to its 50-day average",
-      "detail": "Close 344.39 is within 2.0% of the 50-day SMA (344.67, -0.1%) while still above its 200-day average.",
-      "evidence": {
-        "close": 344.39,
-        "as_of": "2026-12-04",
-        "ma": 344.6676,
-        "distance": -0.0008
-      },
-      "notified": true
-    },
-    {
-      "fired_at": "2026-12-04T16:12:00+00:00",
-      "instrument_id": "amzn",
-      "rule_id": "pullback_to_50",
-      "level": "medium",
-      "headline": "Pulled back to its 50-day average",
-      "detail": "Close 253.71 is within 2.0% of the 50-day SMA (255.78, -0.8%) while still above its 200-day average.",
-      "evidence": {
-        "close": 253.71,
-        "as_of": "2026-12-04",
-        "ma": 255.7822,
-        "distance": -0.0081
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-04T16:12:00+00:00",
-      "instrument_id": "msft",
-      "rule_id": "oversold_dip",
-      "level": "medium",
-      "headline": "RSI(14) fell below 30 \u2014 27.6",
-      "detail": "RSI(14) is 27.6, under your 30 threshold, at a close of 452.46. Commonly described as oversold; in a downtrend RSI can stay low for weeks.",
-      "evidence": {
-        "close": 452.46,
-        "as_of": "2026-12-04",
-        "rsi": 27.6435,
-        "threshold": 30.0
-      },
-      "notified": true
     }
   ],
   "problems": [],
@@ -1998,7 +1998,7 @@
       21.44,
       24.98,
       0.0,
-      2.29
+      13.87
     ],
     "aapl": [
       26.08,
@@ -2680,7 +2680,7 @@
       10.49,
       18.4,
       10.58,
-      9.89
+      9.61
     ],
     "eth": [
       100.0,
@@ -2742,7 +2742,7 @@
       8.47,
       15.57,
       11.51,
-      11.39
+      11.78
     ],
     "sol": [
       100.0,
@@ -2804,7 +2804,7 @@
       5.84,
       11.25,
       3.36,
-      2.8
+      1.0
     ]
   },
   "counts": {
