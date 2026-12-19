@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:59:40+00:00",
-  "generated_at_human": "19 Dec 2026, 00:59 UTC",
+  "generated_at": "2026-12-19T15:25:48+00:00",
+  "generated_at_human": "19 Dec 2026, 15:25 UTC",
   "timezone": "Europe/Dublin",
   "totals": {
     "withheld": true,
@@ -81,7 +81,7 @@
       "sma50": 256.5926,
       "sma200": 249.7072,
       "rsi14": 57.0794,
-      "atr14": 8.4057,
+      "atr14": 8.4061,
       "realized_vol_20": 0.3485,
       "from_252d_high": -0.0692,
       "bars": 400,
@@ -108,7 +108,7 @@
       "sma50": 345.4924,
       "sma200": 310.6487,
       "rsi14": 45.3614,
-      "atr14": 7.4197,
+      "atr14": 7.434,
       "realized_vol_20": 0.2248,
       "from_252d_high": -0.058,
       "bars": 400,
@@ -128,16 +128,16 @@
       "trade_note": "Revolut crypto fees run up to 1.49% depending on plan \u2014 far higher than its equity commissions. Factor that into any short-horizon idea.",
       "is_proxy": true,
       "as_of": "2026-12-19",
-      "close": 43304.0,
-      "change_1d": 0.0107,
-      "change_5d": 0.0176,
-      "change_21d": -0.2021,
-      "sma50": 54873.0,
-      "sma200": 60807.1265,
-      "rsi14": 36.6034,
-      "atr14": 2612.6701,
-      "realized_vol_20": 0.7965,
-      "from_252d_high": -0.4368,
+      "close": 44345.3,
+      "change_1d": 0.035,
+      "change_5d": 0.042,
+      "change_21d": -0.1829,
+      "sma50": 54893.826,
+      "sma200": 60812.333,
+      "rsi14": 40.3046,
+      "atr14": 2686.9201,
+      "realized_vol_20": 0.8091,
+      "from_252d_high": -0.4232,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -162,7 +162,7 @@
       "sma50": 90.2858,
       "sma200": 99.1162,
       "rsi14": 40.2312,
-      "atr14": 3.2604,
+      "atr14": 3.2654,
       "realized_vol_20": 0.4385,
       "from_252d_high": -0.3467,
       "bars": 400,
@@ -182,16 +182,16 @@
       "trade_note": "Not something to trade here \u2014 tracked because it moves the EUR value of every USD-denominated holding above. Forex is on Twelve Data's free tier.",
       "is_proxy": false,
       "as_of": "2026-12-19",
-      "close": 1.0667,
-      "change_1d": -0.0017,
-      "change_5d": -0.007,
-      "change_21d": -0.0252,
+      "close": 1.0671,
+      "change_1d": -0.0013,
+      "change_5d": -0.0067,
+      "change_21d": -0.0249,
       "sma50": 1.0952,
       "sma200": 1.1321,
-      "rsi14": 31.5523,
+      "rsi14": 31.8372,
       "atr14": 0.0059,
       "realized_vol_20": 0.0643,
-      "from_252d_high": -0.096,
+      "from_252d_high": -0.0956,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -209,16 +209,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-19",
-      "close": 1446.13,
-      "change_1d": 0.0181,
-      "change_5d": 0.1224,
-      "change_21d": -0.0393,
-      "sma50": 1596.9718,
-      "sma200": 1799.7254,
-      "rsi14": 51.048,
-      "atr14": 91.194,
-      "realized_vol_20": 0.71,
-      "from_252d_high": -0.4032,
+      "close": 1465.57,
+      "change_1d": 0.0317,
+      "change_5d": 0.1375,
+      "change_21d": -0.0263,
+      "sma50": 1597.3606,
+      "sma200": 1799.8226,
+      "rsi14": 52.7462,
+      "atr14": 92.8833,
+      "realized_vol_20": 0.7162,
+      "from_252d_high": -0.3951,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -324,7 +324,7 @@
       "sma50": 355.661,
       "sma200": 393.4579,
       "rsi14": 42.5289,
-      "atr14": 7.4714,
+      "atr14": 7.4721,
       "realized_vol_20": 0.309,
       "from_252d_high": -0.3265,
       "bars": 400,
@@ -378,7 +378,7 @@
       "sma50": 200.9126,
       "sma200": 200.2098,
       "rsi14": 48.9611,
-      "atr14": 3.276,
+      "atr14": 3.2756,
       "realized_vol_20": 0.2691,
       "from_252d_high": -0.0747,
       "bars": 400,
@@ -405,7 +405,7 @@
       "sma50": 501.8318,
       "sma200": 449.3929,
       "rsi14": 43.1583,
-      "atr14": 15.467,
+      "atr14": 15.4677,
       "realized_vol_20": 0.3811,
       "from_252d_high": -0.1865,
       "bars": 400,
@@ -432,7 +432,7 @@
       "sma50": 678.133,
       "sma200": 687.1411,
       "rsi14": 56.1668,
-      "atr14": 17.7738,
+      "atr14": 17.7813,
       "realized_vol_20": 0.4297,
       "from_252d_high": -0.1076,
       "bars": 400,
@@ -459,7 +459,7 @@
       "sma50": 174.1384,
       "sma200": 198.9299,
       "rsi14": 46.0812,
-      "atr14": 9.4496,
+      "atr14": 9.4499,
       "realized_vol_20": 1.3058,
       "from_252d_high": -0.4097,
       "bars": 400,
@@ -486,7 +486,7 @@
       "sma50": 55.8198,
       "sma200": 57.9179,
       "rsi14": 52.5815,
-      "atr14": 1.5139,
+      "atr14": 1.5135,
       "realized_vol_20": 0.3778,
       "from_252d_high": -0.2235,
       "bars": 400,
@@ -513,7 +513,7 @@
       "sma50": 741.9984,
       "sma200": 735.8845,
       "rsi14": 51.472,
-      "atr14": 13.6571,
+      "atr14": 13.6578,
       "realized_vol_20": 0.2907,
       "from_252d_high": -0.0664,
       "bars": 400,
@@ -533,16 +533,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-19",
-      "close": 55.5,
-      "change_1d": 0.0264,
-      "change_5d": 0.0673,
-      "change_21d": -0.1393,
-      "sma50": 65.4242,
-      "sma200": 75.1548,
-      "rsi14": 43.3411,
-      "atr14": 3.5987,
-      "realized_vol_20": 0.7789,
-      "from_252d_high": -0.4861,
+      "close": 56.65,
+      "change_1d": 0.0477,
+      "change_5d": 0.0894,
+      "change_21d": -0.1214,
+      "sma50": 65.4472,
+      "sma200": 75.1606,
+      "rsi14": 46.1043,
+      "atr14": 3.6651,
+      "realized_vol_20": 0.7934,
+      "from_252d_high": -0.4754,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -555,30 +555,30 @@
       "rule_id": "unusual_volume",
       "level": "low",
       "headline": "Unusual volume \u2014 3.7 sigma above normal",
-      "detail": "Volume 145,365,100 vs a 20-day average of 49,418,465 (3.7 standard deviations). Price moved +2.7% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
+      "detail": "Volume 146,100,300 vs a 20-day average of 49,455,225 (3.7 standard deviations). Price moved +2.7% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
       "evidence": {
         "close": 337.76,
         "as_of": "2026-12-18",
-        "volume_z": 3.6996,
-        "volume": 145365100.0,
+        "volume_z": 3.707,
+        "volume": 146100300.0,
         "day_change": 0.0275
       },
-      "fired_at": "2026-12-19T00:59:40+00:00"
+      "fired_at": "2026-12-19T15:25:48+00:00"
     },
     {
       "instrument_id": "msft",
       "rule_id": "unusual_volume",
       "level": "low",
       "headline": "Unusual volume \u2014 3.1 sigma above normal",
-      "detail": "Volume 62,141,773 vs a 20-day average of 30,115,084 (3.1 standard deviations). Price moved +2.9% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
+      "detail": "Volume 62,650,500 vs a 20-day average of 30,140,520 (3.1 standard deviations). Price moved +2.9% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
       "evidence": {
         "close": 452.15,
         "as_of": "2026-12-18",
-        "volume_z": 3.1172,
-        "volume": 62141773.0,
+        "volume_z": 3.14,
+        "volume": 62650500.0,
         "day_change": 0.0295
       },
-      "fired_at": "2026-12-19T00:59:40+00:00"
+      "fired_at": "2026-12-19T15:25:48+00:00"
     },
     {
       "instrument_id": "nvda",
@@ -592,10 +592,57 @@
         "change": 0.1073,
         "days": 5
       },
-      "fired_at": "2026-12-19T00:59:40+00:00"
+      "fired_at": "2026-12-19T15:25:48+00:00"
     }
   ],
   "signals_recent": [
+    {
+      "fired_at": "2026-12-19T15:25:48+00:00",
+      "instrument_id": "nvda",
+      "rule_id": "big_move_5d",
+      "level": "medium",
+      "headline": "Up 10.7% over 5 sessions",
+      "detail": "Close moved from 127.53 to 141.22 (+10.7%) over 5 sessions, past your 10.0% threshold.",
+      "evidence": {
+        "close": 141.22,
+        "as_of": "2026-12-18",
+        "change": 0.1073,
+        "days": 5
+      },
+      "notified": true
+    },
+    {
+      "fired_at": "2026-12-19T15:25:48+00:00",
+      "instrument_id": "msft",
+      "rule_id": "unusual_volume",
+      "level": "low",
+      "headline": "Unusual volume \u2014 3.1 sigma above normal",
+      "detail": "Volume 62,650,500 vs a 20-day average of 30,140,520 (3.1 standard deviations). Price moved +2.9% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
+      "evidence": {
+        "close": 452.15,
+        "as_of": "2026-12-18",
+        "volume_z": 3.14,
+        "volume": 62650500.0,
+        "day_change": 0.0295
+      },
+      "notified": true
+    },
+    {
+      "fired_at": "2026-12-19T15:25:48+00:00",
+      "instrument_id": "aapl",
+      "rule_id": "unusual_volume",
+      "level": "low",
+      "headline": "Unusual volume \u2014 3.7 sigma above normal",
+      "detail": "Volume 146,100,300 vs a 20-day average of 49,455,225 (3.7 standard deviations). Price moved +2.7% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
+      "evidence": {
+        "close": 337.76,
+        "as_of": "2026-12-18",
+        "volume_z": 3.707,
+        "volume": 146100300.0,
+        "day_change": 0.0275
+      },
+      "notified": true
+    },
     {
       "fired_at": "2026-12-19T00:59:40+00:00",
       "instrument_id": "nvda",
@@ -1462,52 +1509,6 @@
         "direction": "up"
       },
       "notified": false
-    },
-    {
-      "fired_at": "2026-12-13T01:49:01+00:00",
-      "instrument_id": "amzn",
-      "rule_id": "pullback_to_50",
-      "level": "medium",
-      "headline": "Pulled back to its 50-day average",
-      "detail": "Close 252.39 is within 2.0% of the 50-day SMA (256.49, -1.6%) while still above its 200-day average.",
-      "evidence": {
-        "close": 252.39,
-        "as_of": "2026-12-11",
-        "ma": 256.4914,
-        "distance": -0.016
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-12T11:33:31+00:00",
-      "instrument_id": "ryanair",
-      "rule_id": "unusual_volume",
-      "level": "low",
-      "headline": "Unusual volume \u2014 3.2 sigma above normal",
-      "detail": "Volume 1,803,800 vs a 20-day average of 895,490 (3.2 standard deviations). Price moved +7.0% on the day. Volume spikes often mark news; check what happened before reading anything into the price.",
-      "evidence": {
-        "close": 59.54,
-        "as_of": "2026-12-11",
-        "volume_z": 3.2049,
-        "volume": 1803800.0,
-        "day_change": 0.0695
-      },
-      "notified": true
-    },
-    {
-      "fired_at": "2026-12-12T11:33:31+00:00",
-      "instrument_id": "ryanair",
-      "rule_id": "big_move_1d",
-      "level": "medium",
-      "headline": "Up 7.0% on the day",
-      "detail": "Close moved from 55.67 to 59.54 (+7.0%) on the day, past your 5.0% threshold.",
-      "evidence": {
-        "close": 59.54,
-        "as_of": "2026-12-11",
-        "change": 0.0695,
-        "days": 1
-      },
-      "notified": true
     }
   ],
   "problems": [
@@ -1972,7 +1973,7 @@
       0.0,
       11.01,
       3.59,
-      0.39
+      1.13
     ],
     "aapl": [
       45.36,
@@ -2654,7 +2655,7 @@
       3.83,
       5.33,
       8.48,
-      9.79
+      12.77
     ],
     "eth": [
       100.0,
@@ -2716,7 +2717,7 @@
       4.37,
       10.99,
       19.56,
-      22.21
+      24.22
     ],
     "sol": [
       100.0,
@@ -2778,7 +2779,7 @@
       0.0,
       3.22,
       7.49,
-      10.71
+      13.3
     ]
   },
   "counts": {
