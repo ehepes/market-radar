@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T01:57:30+00:00",
-  "generated_at_human": "25 Dec 2026, 01:57 UTC",
+  "generated_at": "2026-12-25T15:03:32+00:00",
+  "generated_at_human": "25 Dec 2026, 15:03 UTC",
   "timezone": "Europe/Dublin",
   "totals": {
     "withheld": true,
@@ -81,7 +81,7 @@
       "sma50": 257.6982,
       "sma200": 250.8883,
       "rsi14": 63.6927,
-      "atr14": 7.1962,
+      "atr14": 7.1984,
       "realized_vol_20": 0.2629,
       "from_252d_high": -0.0345,
       "bars": 400,
@@ -128,16 +128,16 @@
       "trade_note": "Revolut crypto fees run up to 1.49% depending on plan \u2014 far higher than its equity commissions. Factor that into any short-horizon idea.",
       "is_proxy": true,
       "as_of": "2026-12-25",
-      "close": 46336.4,
-      "change_1d": 0.008,
-      "change_5d": 0.0663,
-      "change_21d": 0.1016,
-      "sma50": 51893.306,
-      "sma200": 60515.6075,
-      "rsi14": 49.5495,
-      "atr14": 2483.7355,
+      "close": 46241.4,
+      "change_1d": 0.0059,
+      "change_5d": 0.0641,
+      "change_21d": 0.0993,
+      "sma50": 51891.406,
+      "sma200": 60515.1325,
+      "rsi14": 49.28,
+      "atr14": 2556.7212,
       "realized_vol_20": 0.5506,
-      "from_252d_high": -0.3973,
+      "from_252d_high": -0.3986,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -162,7 +162,7 @@
       "sma50": 90.8408,
       "sma200": 98.7488,
       "rsi14": 46.9534,
-      "atr14": 2.8796,
+      "atr14": 2.8819,
       "realized_vol_20": 0.371,
       "from_252d_high": -0.3264,
       "bars": 400,
@@ -182,16 +182,16 @@
       "trade_note": "Not something to trade here \u2014 tracked because it moves the EUR value of every USD-denominated holding above. Forex is on Twelve Data's free tier.",
       "is_proxy": false,
       "as_of": "2026-12-25",
-      "close": 1.0702,
-      "change_1d": -0.0005,
-      "change_5d": 0.0021,
-      "change_21d": -0.0119,
+      "close": 1.0705,
+      "change_1d": -0.0002,
+      "change_5d": 0.0023,
+      "change_21d": -0.0116,
       "sma50": 1.0892,
       "sma200": 1.1296,
-      "rsi14": 39.2388,
-      "atr14": 0.0055,
+      "rsi14": 39.5103,
+      "atr14": 0.0056,
       "realized_vol_20": 0.0658,
-      "from_252d_high": -0.0921,
+      "from_252d_high": -0.0919,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -209,16 +209,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-25",
-      "close": 1465.22,
-      "change_1d": 0.0042,
-      "change_5d": 0.0161,
-      "change_21d": 0.1216,
-      "sma50": 1524.9952,
-      "sma200": 1799.1696,
-      "rsi14": 52.8965,
-      "atr14": 83.3889,
-      "realized_vol_20": 0.5222,
-      "from_252d_high": -0.3953,
+      "close": 1473.19,
+      "change_1d": 0.0096,
+      "change_5d": 0.0217,
+      "change_21d": 0.1277,
+      "sma50": 1525.1546,
+      "sma200": 1799.2094,
+      "rsi14": 53.626,
+      "atr14": 87.2639,
+      "realized_vol_20": 0.522,
+      "from_252d_high": -0.392,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -243,7 +243,7 @@
       "sma50": 64.4048,
       "sma200": 66.673,
       "rsi14": 53.7744,
-      "atr14": 0.817,
+      "atr14": 0.8173,
       "realized_vol_20": 0.1769,
       "from_252d_high": -0.1133,
       "bars": 400,
@@ -270,7 +270,7 @@
       "sma50": 152.0124,
       "sma200": 153.71,
       "rsi14": 53.8382,
-      "atr14": 2.1804,
+      "atr14": 2.1808,
       "realized_vol_20": 0.1863,
       "from_252d_high": -0.0706,
       "bars": 400,
@@ -324,7 +324,7 @@
       "sma50": 351.6676,
       "sma200": 390.5808,
       "rsi14": 42.5448,
-      "atr14": 6.4708,
+      "atr14": 6.4711,
       "realized_vol_20": 0.2451,
       "from_252d_high": -0.3296,
       "bars": 400,
@@ -405,7 +405,7 @@
       "sma50": 495.6548,
       "sma200": 450.4704,
       "rsi14": 49.7193,
-      "atr14": 13.5759,
+      "atr14": 13.5824,
       "realized_vol_20": 0.3728,
       "from_252d_high": -0.1604,
       "bars": 400,
@@ -432,7 +432,7 @@
       "sma50": 672.842,
       "sma200": 688.5527,
       "rsi14": 56.5939,
-      "atr14": 15.8134,
+      "atr14": 15.8145,
       "realized_vol_20": 0.2848,
       "from_252d_high": -0.1038,
       "bars": 400,
@@ -459,7 +459,7 @@
       "sma50": 167.2102,
       "sma200": 198.0686,
       "rsi14": 47.3905,
-      "atr14": 8.5941,
+      "atr14": 8.5946,
       "realized_vol_20": 0.6774,
       "from_252d_high": -0.4072,
       "bars": 400,
@@ -486,7 +486,7 @@
       "sma50": 56.2932,
       "sma200": 57.821,
       "rsi14": 59.9723,
-      "atr14": 1.3304,
+      "atr14": 1.3302,
       "realized_vol_20": 0.333,
       "from_252d_high": -0.194,
       "bars": 400,
@@ -533,16 +533,16 @@
       "trade_note": null,
       "is_proxy": true,
       "as_of": "2026-12-25",
-      "close": 57.42,
-      "change_1d": 0.0044,
-      "change_5d": 0.0311,
-      "change_21d": 0.0783,
-      "sma50": 62.1794,
-      "sma200": 75.1115,
-      "rsi14": 49.6613,
-      "atr14": 3.3398,
-      "realized_vol_20": 0.5184,
-      "from_252d_high": -0.4683,
+      "close": 57.11,
+      "change_1d": -0.001,
+      "change_5d": 0.0255,
+      "change_21d": 0.0725,
+      "sma50": 62.1732,
+      "sma200": 75.11,
+      "rsi14": 48.9177,
+      "atr14": 3.4112,
+      "realized_vol_20": 0.5188,
+      "from_252d_high": -0.4712,
       "bars": 400,
       "earnings_date": null,
       "earnings_when": null,
@@ -562,7 +562,7 @@
         "ma": 738.6098,
         "distance": 0.0022
       },
-      "fired_at": "2026-12-25T01:57:30+00:00"
+      "fired_at": "2026-12-25T15:03:32+00:00"
     },
     {
       "instrument_id": "aapl",
@@ -576,7 +576,7 @@
         "ma": 345.6886,
         "distance": -0.0001
       },
-      "fired_at": "2026-12-25T01:57:30+00:00"
+      "fired_at": "2026-12-25T15:03:32+00:00"
     },
     {
       "instrument_id": "aapl",
@@ -591,7 +591,7 @@
         "signal": -2.4306,
         "direction": "up"
       },
-      "fired_at": "2026-12-25T01:57:30+00:00"
+      "fired_at": "2026-12-25T15:03:32+00:00"
     },
     {
       "instrument_id": "amzn",
@@ -605,10 +605,71 @@
         "breakout_level": 273.5,
         "direction": "up"
       },
-      "fired_at": "2026-12-25T01:57:30+00:00"
+      "fired_at": "2026-12-25T15:03:32+00:00"
     }
   ],
   "signals_recent": [
+    {
+      "fired_at": "2026-12-25T15:03:32+00:00",
+      "instrument_id": "amzn",
+      "rule_id": "breakout_20d",
+      "level": "medium",
+      "headline": "Broke above its 20-day high",
+      "detail": "Close 274.21 is above the prior 20-day high of 273.50 (+0.3%).",
+      "evidence": {
+        "close": 274.21,
+        "as_of": "2026-12-24",
+        "breakout_level": 273.5,
+        "direction": "up"
+      },
+      "notified": false
+    },
+    {
+      "fired_at": "2026-12-25T15:03:32+00:00",
+      "instrument_id": "aapl",
+      "rule_id": "momentum_turn",
+      "level": "low",
+      "headline": "MACD crossed above its signal line",
+      "detail": "MACD (-2.005) crossed above the signal line (-2.431) at a close of 345.67.",
+      "evidence": {
+        "close": 345.67,
+        "as_of": "2026-12-24",
+        "macd": -2.0052,
+        "signal": -2.4306,
+        "direction": "up"
+      },
+      "notified": false
+    },
+    {
+      "fired_at": "2026-12-25T15:03:32+00:00",
+      "instrument_id": "aapl",
+      "rule_id": "pullback_to_50",
+      "level": "medium",
+      "headline": "Pulled back to its 50-day average",
+      "detail": "Close 345.67 is within 2.0% of the 50-day SMA (345.69, -0.0%) while still above its 200-day average.",
+      "evidence": {
+        "close": 345.67,
+        "as_of": "2026-12-24",
+        "ma": 345.6886,
+        "distance": -0.0001
+      },
+      "notified": false
+    },
+    {
+      "fired_at": "2026-12-25T15:03:32+00:00",
+      "instrument_id": "sp500",
+      "rule_id": "pullback_to_50",
+      "level": "medium",
+      "headline": "Pulled back to its 50-day average",
+      "detail": "Close 740.23 is within 2.0% of the 50-day SMA (738.61, +0.2%) while still above its 200-day average.",
+      "evidence": {
+        "close": 740.23,
+        "as_of": "2026-12-24",
+        "ma": 738.6098,
+        "distance": 0.0022
+      },
+      "notified": false
+    },
     {
       "fired_at": "2026-12-25T01:57:30+00:00",
       "instrument_id": "amzn",
@@ -1460,66 +1521,6 @@
         "days": 1
       },
       "notified": false
-    },
-    {
-      "fired_at": "2026-12-17T17:50:18+00:00",
-      "instrument_id": "eth",
-      "rule_id": "crypto_big_move_1d",
-      "level": "medium",
-      "headline": "Up 9.2% on the day",
-      "detail": "Close moved from 1,273.38 to 1,391.15 (+9.2%) on the day, past your 8.0% threshold.",
-      "evidence": {
-        "close": 1391.15,
-        "as_of": "2026-12-17",
-        "change": 0.0925,
-        "days": 1
-      },
-      "notified": true
-    },
-    {
-      "fired_at": "2026-12-17T17:50:18+00:00",
-      "instrument_id": "asml",
-      "rule_id": "big_move_5d",
-      "level": "medium",
-      "headline": "Up 11.9% over 5 sessions",
-      "detail": "Close moved from 1,247.01 to 1,395.04 (+11.9%) over 5 sessions, past your 10.0% threshold.",
-      "evidence": {
-        "close": 1395.035,
-        "as_of": "2026-12-17",
-        "change": 0.1187,
-        "days": 5
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-17T17:50:18+00:00",
-      "instrument_id": "amzn",
-      "rule_id": "pullback_to_50",
-      "level": "medium",
-      "headline": "Pulled back to its 50-day average",
-      "detail": "Close 259.52 is within 2.0% of the 50-day SMA (256.39, +1.2%) while still above its 200-day average.",
-      "evidence": {
-        "close": 259.52,
-        "as_of": "2026-12-17",
-        "ma": 256.388,
-        "distance": 0.0122
-      },
-      "notified": false
-    },
-    {
-      "fired_at": "2026-12-17T14:32:46+00:00",
-      "instrument_id": "asml",
-      "rule_id": "big_move_5d",
-      "level": "medium",
-      "headline": "Up 11.0% over 5 sessions",
-      "detail": "Close moved from 1,247.01 to 1,383.60 (+11.0%) over 5 sessions, past your 10.0% threshold.",
-      "evidence": {
-        "close": 1383.595,
-        "as_of": "2026-12-17",
-        "change": 0.1095,
-        "days": 5
-      },
-      "notified": true
     }
   ],
   "problems": [
@@ -1985,7 +1986,7 @@
       7.29,
       1.45,
       7.56,
-      6.63
+      7.11
     ],
     "aapl": [
       11.73,
@@ -2667,7 +2668,7 @@
       14.99,
       12.61,
       18.44,
-      19.55
+      19.26
     ],
     "eth": [
       94.85,
@@ -2729,7 +2730,7 @@
       22.91,
       21.33,
       24.65,
-      25.3
+      26.16
     ],
     "sol": [
       97.95,
@@ -2791,7 +2792,7 @@
       13.65,
       11.38,
       15.64,
-      16.25
+      15.5
     ]
   },
   "counts": {
